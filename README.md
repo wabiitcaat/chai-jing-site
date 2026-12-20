@@ -1,5 +1,7 @@
 # 柴静节目时间线（chai-jing-site）
 
+网站地址：https://wabiitcaat.github.io/chai-jing-site/
+
 按时期整理柴静公开节目与作品的静态网站，部署于 GitHub Pages。
 
 分期：早期电台与湖南时期、央视《新闻调查》与《看见》时期、独立调查《穹顶之下》、旅居欧洲《陌生人》、YouTube 自媒体时期、书籍。
